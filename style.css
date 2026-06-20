@@ -1,0 +1,213 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    padding: 20px;
+}
+
+/* Main Container */
+.container{
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    border-radius: 20px;
+    padding: 35px;
+    box-shadow: 0 20px 40px rgba(0,0,0,.25);
+    animation: fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Sections */
+.password-section,
+.strength-section,
+.requirements{
+    margin-bottom: 25px;
+}
+
+/* Label */
+label{
+    display: block;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* Password Box */
+.password-box{
+    display: flex;
+    align-items: center;
+    background: #f5f7fb;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* Focus Effect */
+.password-box:focus-within{
+    border-color: #4f8cff;
+    box-shadow: 0 10px 25px rgba(0,255,255,.25);
+    transform: translateY(-3px);
+}
+
+/* Input */
+.password-box input{
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 15px;
+    font-size: 16px;
+    color: #222;
+}
+
+/* Placeholder */
+.password-box input::placeholder{
+    color: #999;
+}
+
+/* Eye Button */
+.password-box button{
+    width: 55px;
+    height: 55px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 18px;
+    color: #666;
+    transition: .3s;
+}
+
+.password-box button:hover{
+    color: #4f8cff;
+}
+
+/* Strength Row */
+.strength-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+/* Default Strength */
+#strengthText{
+    color: red;
+    transition: all .3s ease;
+}
+
+.progress-bar{
+    width: 100%;
+    height: 10px;
+    background: #ddd;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* Colored Part */
+#progress{
+    width: 0%;
+    height: 100%;
+    background: #ff3b30;
+    border-radius: 20px;
+    transition: width .4s ease, background-color .4s ease; /* Animate width and color */
+}
+
+/* Requirements Heading */
+.requirements h3{
+    margin-bottom: 15px;
+    color: #222;
+    font-size: 18px;
+}
+
+/* List */
+.requirements ul{
+    list-style: none;
+}
+
+/* Each Requirement */
+.requirements li{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    color: #777;
+    font-size: 15px;
+    transition: .3s;
+}
+
+/* Default Icon */
+.requirements li .icon{
+    width: 22px;
+    height: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    background: #ffdddd;
+    color: #ff3b30;
+    font-size: 13px;
+}
+
+/* Valid Requirement */
+.valid{
+    color: #2e7d32 !important;
+}
+
+.valid .icon{
+    background: #d8ffe0;
+    color: #2e7d32;
+}
+
+/* Invalid Requirement */
+.invalid{
+    color: #777;
+}
+
+/* Hover */
+.requirements li:hover{
+    transform: translateX(6px);
+}
+
+.pop{
+    animation: pop .3s;
+}
+
+@keyframes pop{
+    0%{ transform: scale(.8); }
+    50%{ transform: scale(1.2); }
+    100%{ transform: scale(1); }
+}
+
+/* Responsive */
+@media(max-width: 600px){
+    .container{ padding: 25px; }
+    .container h1{ font-size: 1.7rem; }
+    .password-box input{ font-size: 15px; }
+    .password-box button{ width: 50px; height: 50px; }
+}

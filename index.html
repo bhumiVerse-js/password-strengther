@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> PASSWORD STRENGTH CHECKER </title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+    <main class="container">
+        <h1> PASSWORD STRENGTH CHECKER </h1>
+        <pre> Create a secured password and check it's strength instantly </pre>
+
+        <section class="password-section">
+            <label for="password">Password</label>
+            <div class="password-box">
+                <input type="password" id="password" placeholder="Enter your password">
+                <button id="togglePassword" type="button">
+                    <i class="fa-solid fa-eye"></i>
+                </button>
+            </div>
+        </section>
+
+        <section class="strength-section">
+            <div class="strength-info">
+                <span>Strength</span>
+                <span id="strengthText">Weak</span>
+            </div>
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+        </section>
+
+        <section class="requirements">
+            <h3>Password Requirements</h3>
+            <ul>
+                <li id="length" class="invalid">
+                    <span class="icon">✖</span>
+                    <span>At least 8 characters</span>
+                </li>
+                <li id="uppercase" class="invalid">
+                    <span class="icon">✖</span>
+                    <span>One uppercase letter</span>
+                </li>
+                <li id="lowercase" class="invalid">
+                    <span class="icon">✖</span>
+                    <span>One lowercase letter</span>
+                </li>
+                <li id="number" class="invalid">
+                    <span class="icon">✖</span>
+                    <span>One number</span>
+                </li>
+                <li id="special" class="invalid">
+                    <span class="icon">✖</span>
+                    <span>One special character</span>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
